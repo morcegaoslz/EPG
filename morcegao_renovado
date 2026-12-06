@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U x-tvg-url="http://nitrohd.xyz:80/xmltv.php?username=317183441&password=945713147"
 #EXT-X-SESSION-DATA:DATA-ID="com.xui.1_5_5r2"
 #EXTINF:-1 tvg-id="" tvg-name="RECORD SP FHD" tvg-logo="https://i.imgur.com/10JNXVX.png" group-title="♦️  REDE RECORD",RECORD SP FHD
 http://brplayer.xyz:80/438200193/440961511/784811.ts
